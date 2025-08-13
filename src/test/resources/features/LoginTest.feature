@@ -10,7 +10,7 @@ Feature: Property Turkey Login and Navigation
     And I click on the card scale element
     And I click on the properties link
     Then I should be navigated to the properties page
-    And I process all continue buttons    until page "3"
+    And I process all continue buttons until page "3"
     
   @translate
   Scenario: Process all translate buttons
@@ -20,5 +20,3 @@ Feature: Property Turkey Login and Navigation
     And I click on the properties link
     Then I should be navigated to the properties page
     And I process all translate buttons until page "110"
-
-    1
